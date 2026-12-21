@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Riley Nguyen | Portfolio</title>
+<script>
+  // Old links like /projects/battery-pack.html go to the same page under /portfolio/.
+  var path = location.pathname;
+  if (path.indexOf("/portfolio") !== 0) {
+    location.replace("https://rileynguyen07.github.io/portfolio" + path + location.search + location.hash);
+  }
+</script>
+</head>
+<body>
+<p>Page not found. Go to <a href="https://rileynguyen07.github.io/portfolio/">Riley Nguyen's portfolio</a>.</p>
+</body>
+</html>
